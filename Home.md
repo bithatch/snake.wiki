@@ -1,3 +1,3 @@
 Welcome to the Snake wiki!
 
- * <MacroScripts> (experimental)
+ * [Macro Scripts](MacroScripts) (experimental)
