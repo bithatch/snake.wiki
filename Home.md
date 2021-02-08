@@ -1,4 +1,5 @@
 Welcome to the Snake wiki!
 
- * [Macro Scripts](MacroScripts) (experimental)
+ * [The 3 Macro Systems](The-3-Macro-Systems)
+ * [Macro Scripts](MacroScripts) (WIP)
  * [Uninstalling](Uninstalling)
