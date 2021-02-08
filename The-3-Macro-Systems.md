@@ -28,7 +28,7 @@ Pro
 Con
 
  * Only currently works with keyboards although broader support is expected later
- * Requires uinput read/write permissions
+ * Requires uinput read/write permissions (see below)
  * Harder to install at moment, requires special branch to be built and installed
 
 ### macrolib 
@@ -45,6 +45,15 @@ Pro
 
 Con
 
- * Requires uinput read and write permission 
+ * Requires uinput read and write permission  (see below)
  * Requires a Snake layout (you can create your own)
 
+# Adding Permissions For UInput based macro systems
+
+Two of the above systems require both read and write access to `/dev/uinput`. For now, you will need to add permission yourself *before* Snake is started.
+
+```
+sudo chmod a+rw /dev/uinput
+```
+
+To make this permanent, add this to a system start up script such as `/etc/rc.local` (or your distributions version of this). Be aware there are security implications for this, it makes it possible to any local process to access your input devices.
