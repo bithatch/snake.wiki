@@ -1,4 +1,8 @@
-There is currently no uninstaller, but the following should work in the meantime from a terminal.
+## Uninstaller
+
+Run the `bin/uninstaller` script from where you installed Snake. This will launch a dialog where you are asked whether to remove configuration as well. If you select this option, all profiles, custom layouts and other application configuration will also be removed.
+
+## Manual Uninstallation
 
 ```bash
 rm -fr ~/path/to/where/you/installed/snake
